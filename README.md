@@ -57,6 +57,7 @@ Connect a database, write SQL or point-and-click, and share dashboards.
 - [Wren AI](https://getwren.ai/) ![](https://shvyac.github.io/b/Canner/WrenAI.svg) - GenBI agent: natural-language questions to governed SQL, charts, and dashboards over 20+ data sources via a semantic/context layer, with MCP access. ([GitHub](https://github.com/Canner/WrenAI))
 - [Chartbrew](https://chartbrew.com/) ![](https://shvyac.github.io/b/chartbrew/chartbrew.svg) - Live dashboards and client reports from APIs, SQL, and NoSQL databases. ([GitHub](https://github.com/chartbrew/chartbrew))
 - [DataGear](https://github.com/datageartech/datagear) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/datageartech/datagear.svg) - Data visualization and analytics platform for freely building data dashboards (Java; ECharts-based charts).
+- [D-Tale](https://github.com/man-group/dtale) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/man-group/dtale.svg) - Web UI for viewing and analyzing pandas DataFrames from Jupyter or a Python session (Flask + React), by Man Group.
 
 ---
 

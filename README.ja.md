@@ -57,6 +57,7 @@ DB に接続し、SQL かクリック操作でグラフを作ってダッシュ�
 - [Wren AI](https://getwren.ai/) ![](https://shvyac.github.io/b/Canner/WrenAI.svg) - GenBI エージェント。自然言語の質問を、セマンティック／コンテキスト層を介して 20 種以上のデータソース上の SQL・チャート・ダッシュボードに変換。MCP 対応。 ([GitHub](https://github.com/Canner/WrenAI))
 - [Chartbrew](https://chartbrew.com/) ![](https://shvyac.github.io/b/chartbrew/chartbrew.svg) - API、SQL、NoSQL DB からライブダッシュボードやレポートを作成。 ([GitHub](https://github.com/chartbrew/chartbrew))
 - [DataGear](https://github.com/datageartech/datagear) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/datageartech/datagear.svg) - データ可視化分析プラットフォーム。ECharts ベースのチャートで自由にデータダッシュボードを作成（Java 製）。
+- [D-Tale](https://github.com/man-group/dtale) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/man-group/dtale.svg) - pandas の DataFrame を Jupyter や Python セッションからブラウザ上で閲覧・分析できるツール（Flask + React）。Man Group 製。
 
 ---
 
