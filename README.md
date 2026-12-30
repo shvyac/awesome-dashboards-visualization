@@ -39,6 +39,7 @@ Grafana-style dashboards for metrics, logs, and traces.
 - [Apache SkyWalking](https://skywalking.apache.org/) ![](https://shvyac.github.io/b/apache/skywalking.svg) - APM and distributed tracing with topology maps and dashboards. ([GitHub](https://github.com/apache/skywalking))
 - [Apache HertzBeat](https://hertzbeat.apache.org/) ![](https://shvyac.github.io/b/apache/hertzbeat.svg) - Agentless real-time monitoring with dashboards, alerting, and status pages. ([GitHub](https://github.com/apache/hertzbeat))
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) ![](https://shvyac.github.io/b/louislam/uptime-kuma.svg) - Self-hosted uptime monitoring with a clean dashboard and public status pages.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) ![](https://shvyac.github.io/b/NikKurkov/sitewatcher.svg) - Self-hosted website monitoring dashboard with response-time history, TLS and domain expiry checks, and public status pages.
 - [Gatus](https://github.com/TwiN/gatus) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/TwiN/gatus.svg) - Developer-oriented, self-hosted health dashboard and status page; endpoints and conditions are defined in YAML, with alerting.
 - [Grafana Dashboards for Kubernetes](https://github.com/dotdc/grafana-dashboards-kubernetes) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/dotdc/grafana-dashboards-kubernetes.svg) - A set of modern, ready-to-import Grafana dashboards for Kubernetes (kube-state-metrics, node-exporter).
 

@@ -39,6 +39,7 @@
 - [Apache SkyWalking](https://skywalking.apache.org/) ![](https://shvyac.github.io/b/apache/skywalking.svg) - トポロジーマップとダッシュボードを備えた APM・分散トレーシング。 ([GitHub](https://github.com/apache/skywalking))
 - [Apache HertzBeat](https://hertzbeat.apache.org/) ![](https://shvyac.github.io/b/apache/hertzbeat.svg) - エージェント不要のリアルタイム監視。ダッシュボード、アラート、ステータスページ付き。 ([GitHub](https://github.com/apache/hertzbeat))
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) ![](https://shvyac.github.io/b/louislam/uptime-kuma.svg) - セルフホストの死活監視。見やすいダッシュボードと公開ステータスページ。
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) ![](https://shvyac.github.io/b/NikKurkov/sitewatcher.svg) - セルフホスト型のウェブサイト監視ダッシュボード。応答時間の履歴、TLS 証明書とドメイン登録の有効期限チェック、公開ステータスページに対応。
 - [Gatus](https://github.com/TwiN/gatus) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/TwiN/gatus.svg) - 開発者向けのセルフホスト型ヘルスダッシュボード兼ステータスページ。エンドポイントと条件を YAML で定義し、アラートにも対応。
 - [Grafana Dashboards for Kubernetes](https://github.com/dotdc/grafana-dashboards-kubernetes) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/dotdc/grafana-dashboards-kubernetes.svg) - Kubernetes 向けの、そのままインポートできるモダンな Grafana ダッシュボード集（kube-state-metrics、node-exporter）。
 
